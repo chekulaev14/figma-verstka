@@ -3,5 +3,6 @@
   "description": "Вёрстка сайтов из макетов Figma 1:1: модель и план до кода, ассеты через REST API, числовая и пиксельная сверка, независимый аудит, посадка на WordPress.",
   "author": { "name": "chekulaev14" },
   "repository": "https://github.com/chekulaev14/figma-verstka",
+  "license": "MIT",
   "keywords": ["figma", "verstka", "html", "css", "wordpress", "pixel-perfect"]
 }
