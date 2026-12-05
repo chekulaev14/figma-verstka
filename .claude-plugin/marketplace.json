@@ -1,0 +1,11 @@
+{
+  "name": "figma-verstka-market",
+  "owner": { "name": "chekulaev14" },
+  "plugins": [
+    {
+      "name": "figma-verstka",
+      "source": "./",
+      "description": "Вёрстка сайтов из макетов Figma 1:1, аудит вёрстки и посадка на WordPress."
+    }
+  ]
+}
